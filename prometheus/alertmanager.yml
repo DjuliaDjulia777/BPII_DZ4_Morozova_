@@ -1,0 +1,4 @@
+route:
+  receiver: default
+receivers:
+  - name: default   # алерты видны в UI; сюда можно добавить Telegram/Slack
