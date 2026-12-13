@@ -1,0 +1,27 @@
+{
+  "DriftedColumnsCount(drift_share=0.3)": {
+    "count": 10.0,
+    "share": 0.47619047619047616
+  },
+  "ValueDrift(column=duration,method=K-S p_value,threshold=0.05)": 0.00958895491281293,
+  "ValueDrift(column=credit_amount,method=K-S p_value,threshold=0.05)": 0.584980918983971,
+  "ValueDrift(column=age,method=K-S p_value,threshold=0.05)": 4.324047665424968e-09,
+  "ValueDrift(column=checking_status,method=chi-square p_value,threshold=0.05)": 0.00048456098622723875,
+  "ValueDrift(column=credit_history,method=chi-square p_value,threshold=0.05)": 0.0918641672640482,
+  "ValueDrift(column=purpose,method=chi-square p_value,threshold=0.05)": 0.1920519268260005,
+  "ValueDrift(column=savings_status,method=chi-square p_value,threshold=0.05)": 0.001879108013533773,
+  "ValueDrift(column=employment,method=chi-square p_value,threshold=0.05)": 0.01795603297473633,
+  "ValueDrift(column=installment_commitment,method=chi-square p_value,threshold=0.05)": 4.061392675849773e-06,
+  "ValueDrift(column=other_parties,method=chi-square p_value,threshold=0.05)": 0.057006879050478486,
+  "ValueDrift(column=residence_since,method=chi-square p_value,threshold=0.05)": 0.29065566810913585,
+  "ValueDrift(column=property_magnitude,method=chi-square p_value,threshold=0.05)": 0.556185927464615,
+  "ValueDrift(column=other_payment_plans,method=chi-square p_value,threshold=0.05)": 0.00023569881222588142,
+  "ValueDrift(column=housing,method=chi-square p_value,threshold=0.05)": 0.4326556574776318,
+  "ValueDrift(column=existing_credits,method=chi-square p_value,threshold=0.05)": 0.021722793138456258,
+  "ValueDrift(column=job,method=chi-square p_value,threshold=0.05)": 0.707516941727301,
+  "ValueDrift(column=num_dependents,method=Z-test p_value,threshold=0.05)": 0.21465739622767543,
+  "ValueDrift(column=own_telephone,method=Z-test p_value,threshold=0.05)": 0.677539613305284,
+  "ValueDrift(column=foreign_worker,method=Z-test p_value,threshold=0.05)": 0.05554926719235542,
+  "ValueDrift(column=target,method=Z-test p_value,threshold=0.05)": 0.0,
+  "ValueDrift(column=prediction,method=Z-test p_value,threshold=0.05)": 0.0015491501390187956
+}

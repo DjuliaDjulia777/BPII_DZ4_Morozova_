@@ -1,0 +1,15 @@
+{
+  "f1": {
+    "reference": 0.8416289592760181,
+    "age_drift_only": 0.8468468468468469,
+    "current": 0.5505226480836237
+  },
+  "demographic_parity_diff": {
+    "reference": 0.03431372549019607,
+    "current": 0.034678342206079904
+  },
+  "disparate_impact_ratio": {
+    "reference": 0.95625,
+    "current": 0.9481128563984218
+  }
+}
